@@ -1,0 +1,1 @@
+PBKDF2: Password-Based Key Derivation Function is a key derivation function with a sliding computational cost, used to reduce vulnerability to brute-force attacks. Here we are using Kerberos standard with 4096 iterations
